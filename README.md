@@ -23,7 +23,7 @@ The platform is developed using the MERN stack along with additional tools like 
 <img src="https://mui.com/static/logo.png" alt="Material-UI Logo" style="width:50px; height:50px;">
 
 </p>
-## 3. User Roles and Permissions
+##3. User Roles and Permissions
 
 ### Student
 - **Enroll in Courses**: Students can enroll in available courses.
