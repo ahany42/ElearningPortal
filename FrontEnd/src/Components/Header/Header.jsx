@@ -10,6 +10,7 @@ import {useState, useContext, useEffect} from "react";
 import {CurrentUserContext} from "../../App";
 import {NavLink, useLocation} from "react-router-dom";
 import {v4} from "uuid";
+import uniLogo from "../../assets/university_logo.jpg";
 import AccountCircleIcon from '@mui/icons-material/AccountCircle';
 const pages = [
     { name: 'Courses', to: '/courses'}, // This is the only page that is not protected (logged in or not)
@@ -71,7 +72,13 @@ const Header = () => {
                 : {boxShadow: "0 0 20px 2px #00000052", background: "#3d673400"} : {}}>
           <NavLink to='/' style={{textDecoration: 'none'}}
                    onDragStart={(e) => e.preventDefault()}>
-              <div className="logo">E-Learning</div>
+                   <div className="brand-container">
+                        <img src={uniLogo} alt="MRS PTU Logo" className="uni-logo" />
+                        <div className="brand-text">
+                            <div className="brand-title">E-Learning Portal</div>
+                            <div className="brand-subtitle">Maharaja Ranjit Singh Punjab Technical University</div>
+                        </div>
+                    </div>
           </NavLink>
         <div className="header-icon-group">
             {
