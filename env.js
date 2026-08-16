@@ -1,16 +1,27 @@
 const Front_Port = 5173;
 const Back_Port = 3008;
+
 const Front_Origin = `http://localhost:${Front_Port}`;
 const Back_Origin = `http://localhost:${Back_Port}`;
-const Secret_Key= '757f91aa77d116b94e89e8f04d82f611f6628458b2137a365f6fce8c0bdde985'
-const Database_URI = "mongodb+srv://omaralaa927:CYVe9neEYQErTC79@e-learning-system.k5qg3." +
-                            "mongodb.net/e-learning?retryWrites=true&w=majority&appName=e-learning-system";
-process.env.BLOB_READ_WRITE_TOKEN="vercel_blob_rw_TTosywRxXNZ2DYnb_qcClOudOfLxBaF7shq2dGP2RJ3hNxT";
+
+// Set these values in your local .env file.
+// Never commit real credentials to GitHub.
+
+const Secret_Key = process.env.SECRET_KEY || "YOUR_SECRET_KEY_HERE";
+
+const Database_URI =
+    process.env.DATABASE_URI ||
+    "mongodb+srv://USERNAME:PASSWORD@YOUR_CLUSTER.mongodb.net/YOUR_DATABASE?retryWrites=true&w=majority";
+
+const Blob_Read_Write_Token =
+    process.env.BLOB_READ_WRITE_TOKEN || "YOUR_BLOB_TOKEN_HERE";
+
 module.exports = {
     Front_Port,
     Back_Port,
     Front_Origin,
     Back_Origin,
     Database_URI,
-    Secret_Key
-}
+    Secret_Key,
+    Blob_Read_Write_Token,
+};
